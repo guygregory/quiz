@@ -1,0 +1,110 @@
+quiz:
+  id: microsoft-quiz
+  title: Microsoft Challenger Day Quiz
+  version: 1
+
+questions:
+  - id: q001
+    question: Fill in the Blanks! Today is the Micro_____ Challenger Day
+    options:
+      A: Hard
+      B: Soft
+      C: Scooter
+      D: Managed
+    correct: B
+  - id: q002
+    question: 'The best Year Group in Rivermead School is:'
+    options:
+      A: The Teachers
+      B: Year 6
+      C: Year 1
+      D: Year 5
+    correct: D
+  - id: q003
+    question: Who won last month's Sports Day?
+    options:
+      A: Ruby
+      B: Emerald
+      C: Sapphire
+      D: Topaz
+    correct: D
+  - id: q004
+    question: What is Microsoft best known for making?
+    options:
+      A: Chocolate bars
+      B: Computer software and cloud services
+      C: Football boots
+      D: Washing machines
+    correct: B
+  - id: q005
+    question: Microsoft's mission is to empower every _____ and organisation on the planet to achieve more
+    options:
+      A: Computer
+      B: Minecrafter
+      C: Person
+      D: Student
+    correct: C
+  - id: q006
+    question: Microsoft's UK Headquarter Offices are located in....?
+    options:
+      A: London
+      B: Reading
+      C: A giant inflatable taco on the Moon
+      D: Edinburgh
+    correct: B
+  - id: q007
+    question: What is computer science?
+    options:
+      A: Learning how to repair broken screens
+      B: Learning how computers work and how to solve problems using them
+      C: Playing computer games all day
+      D: Typing as fast as possible
+    correct: B
+  - id: q008
+    question: In Minecraft, what might you use to build a house?
+    options:
+      A: Blocks
+      B: Balloons
+      C: Coins
+      D: Sandwiches
+    correct: A
+  - id: q009
+    question: What is AI short for?
+    options:
+      A: Animal Ideas
+      B: Artificial Intelligence
+      C: Automatic Internet
+      D: Amazing Iguanas
+    correct: B
+  - id: q010
+    question: "What is the name of Microsoft's latest AI assistant?"
+    options:
+      A: Cortana
+      B: Copilot
+      C: Clippy
+      D: Tay
+    correct: B
+  - id: q011
+    question: There are 8 billion people in the world. How many people in the world have a disability?
+    options:
+      A: 1 Billion People
+      B: Everyone
+      C: No one
+      D: 1 Million People
+    correct: A
+  - id: q012
+    question: Microsoft helps stop Cyber criminals. Approximately how many email attacks are blocked by Microsoft each year?
+    options:
+      A: Not many - most people use social media
+      B: 37,000 emails blocked per year
+      C: 37 million emails blocked per year
+      D: 37 billion emails blocked per year
+    correct: D
+  - id: q013
+    question: What should you do before clicking a strange link in an email?
+    options:
+      A: Click it quickly
+      B: Share it with everyone
+      C: Check with a trusted adult
+      D: Type in your password
+    correct: C

@@ -1,0 +1,9 @@
+teams:
+  - name: Ruby
+    colour: "#B00020"
+  - name: Sapphire
+    colour: "#0F52BA"
+  - name: Topaz
+    colour: "#C8910C"
+  - name: Emerald
+    colour: "#0A8F5B"

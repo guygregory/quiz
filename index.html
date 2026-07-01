@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Challenger Day Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="title">Microsoft Challenger Day Quiz</h1>
+    <div class="scorechips" id="scorechips"></div>
+    <div class="topcontrols">
+      <button class="tsbtn" id="textDown" title="Smaller text">A−</button>
+      <button class="tsbtn" id="textUp" title="Larger text">A+</button>
+      <button class="iconbtn" id="optionsBtn" title="Options">⚙</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <!-- Welcome -->
+    <section id="welcome" class="view active">
+      <h2>Welcome!</h2>
+      <p class="sub">Press <strong>Start</strong> to begin the quiz.</p>
+      <button class="primary big" id="startBtn">Start Quiz</button>
+    </section>
+
+    <!-- Question -->
+    <section id="quiz" class="view">
+      <div class="qmeta"><span id="qcount"></span></div>
+      <div class="question" id="questionText"></div>
+      <div class="answers" id="answers"></div>
+    </section>
+
+    <!-- Suspense -->
+    <section id="suspense" class="view">
+      <h2>Thank you for playing!</h2>
+      <p class="sub">And the winning team is&hellip;</p>
+      <button class="primary big" id="revealWinnerBtn">Reveal Winner</button>
+    </section>
+
+    <!-- Leaderboard -->
+    <section id="final" class="view">
+      <h2>🏆 Final Leaderboard</h2>
+      <ol class="leaderboard" id="leaderboard"></ol>
+      <button class="primary big" id="restartBtn">Play Again</button>
+    </section>
+  </main>
+
+  <footer class="footbar">
+    <div class="timerwrap" id="timerWrap" hidden>
+      <span class="timer" id="timer">30</span>
+    </div>
+    <div class="hostbtns">
+      <button class="primary" id="revealBtn">Reveal Answers</button>
+      <button class="primary" id="showCorrectBtn" hidden>Show correct answer</button>
+      <button class="ghost" id="prevBtn">◀ Back</button>
+      <button class="ghost" id="nextBtn">Next ▶</button>
+    </div>
+  </footer>
+
+  <!-- Options modal -->
+  <div class="modal" id="optionsModal" hidden>
+    <div class="modalcard">
+      <h2>Options</h2>
+      <label class="opt">Timer
+        <select id="timerSelect">
+          <option value="30" selected>30 seconds</option>
+          <option value="45">45 seconds</option>
+          <option value="60">60 seconds</option>
+          <option value="0">Off</option>
+        </select>
+      </label>
+      <label class="opt opt-row">
+        <input type="checkbox" id="soundToggle" checked /> Sound effects on
+      </label>
+      <label class="opt opt-row">
+        <input type="checkbox" id="aiToggle" /> AI Question Master (reads aloud)
+      </label>
+      <label class="opt opt-row">
+        <input type="checkbox" id="hcToggle" /> High contrast answers
+      </label>
+      <button class="primary" id="closeOptions">Close</button>
+    </div>
+  </div>
+
+  <div id="loaderror" class="errbar" hidden></div>
+
+  <canvas id="fireworks" hidden></canvas>
+
+  <script src="lib/js-yaml.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
