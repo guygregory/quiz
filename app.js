@@ -19,12 +19,14 @@ function playSound(sound) {
   sound.play().catch(() => {});
 }
 
+function stopSound(sound) {
+  if (!sound) return;
+  sound.pause();
+  sound.currentTime = 0;
+}
+
 function stopSoundEffects() {
-  [countdownSound, applauseSound].forEach(sound => {
-    if (!sound) return;
-    sound.pause();
-    sound.currentTime = 0;
-  });
+  [countdownSound, applauseSound].forEach(stopSound);
 }
 
 async function loadData() {
@@ -89,6 +91,8 @@ function renderQuestion() {
   $('revealBtn').disabled = false;
   $('revealBtn').hidden = false;
   $('showCorrectBtn').hidden = true;
+  $('showCorrectBtn').classList.remove('ghost');
+  $('showCorrectBtn').classList.add('primary');
   $('nextBtn').classList.remove('primary');
   $('nextBtn').classList.add('ghost');
   $('timerWrap').hidden = true;
@@ -111,18 +115,26 @@ function startTimer() {
   state.remaining = state.timerMax;
   $('timer').classList.remove('low');
   $('timerWrap').hidden = false;
+  $('showCorrectBtn').hidden = false;
+  $('showCorrectBtn').classList.remove('primary');
+  $('showCorrectBtn').classList.add('ghost');
   $('timer').textContent = state.remaining;
   state.timer = setInterval(() => {
     state.remaining--;
     $('timer').textContent = state.remaining;
     $('timer').classList.toggle('low', state.remaining <= 5);
     if (state.remaining === 8) playSound(countdownSound);
-    if (state.remaining <= 0) { clearInterval(state.timer); $('showCorrectBtn').hidden = false; }
+    if (state.remaining <= 0) {
+      clearInterval(state.timer);
+      $('showCorrectBtn').classList.remove('ghost');
+      $('showCorrectBtn').classList.add('primary');
+    }
   }, 1000);
 }
 
 function highlight() {
   clearInterval(state.timer);
+  if (state.remaining > 0) stopSound(countdownSound);
   $('showCorrectBtn').hidden = true;
   $('nextBtn').classList.remove('ghost');
   $('nextBtn').classList.add('primary');
