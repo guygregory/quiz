@@ -108,3 +108,27 @@ questions:
       C: Check with a trusted adult
       D: Type in your password
     correct: C
+  - id: q014
+    question: What do you call the instructions you give to an AI agent?
+    options:
+      A: A password
+      B: A prompt
+      C: A shortcut
+      D: A download
+    correct: B
+  - id: q015
+    question: What should AI be used for?
+    options:
+      A: To do all my homework for me
+      B: To help people learn and solve problems
+      C: To trick people online
+      D: To avoid thinking for ourselves
+    correct: B
+  - id: q016
+    question: When was Microsoft founded?
+    options:
+      A: 1975
+      B: 1985
+      C: 1995
+      D: 2005
+    correct: A
